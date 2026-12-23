@@ -1,80 +1,80 @@
 ---
-subject: "🛠️ ChatGPT can see your screen + the $0 fix for shadow AI"
-preview: "Plus: Copilot in Excel, one prompt for hard feedback, and the data privacy trap."
+subject: "This Week in AI: a second pair of eyes on a first draft"
+preview: "Three ways to work with text, and an agenda you can practise on without sharing meeting notes."
 issue: 001
-date: 2026-07-04
+date: 2024-12-13
 ---
 
-# The AI Edge — July 4, 2026
+# This Week in AI
 
-*Your weekly guide to using AI at work — no jargon, just what matters.*
+*TRLeadership's briefing for business leaders and non-profit staff who are new to AI.*
+
+**Illustrative issue, not for distribution.** This example looks back at the week ending December 13, 2024. Announcements below describe that week, not today's product plans or prices. Workplace examples are fictional.
+
+## The week in one minute
+
+A draft notice for customers, a welcome email for volunteers, and a public report all need different kinds of editing. This week’s announcements offered ways to revise the first two and ask questions about the third. Pick one short piece of public text to practise on; keep the original beside you to check the result.
+
+## Stories that matter
+
+### Work on a draft without buying a subscription
+
+**What happened:** On December 10, OpenAI made Canvas, a writing workspace in ChatGPT, available on its free and paid plans. A new shortcut let people paste a draft and open it in Canvas.
+
+**Why it matters:** A shop manager could try revising a customer notice before deciding whether the team needs a paid writing tool.
+
+**What to do:** Try shortening a fictional return-policy notice. Check that the shorter version still gives the same deadline.
+
+**Source:** [OpenAI’s release notes, December 10](https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes)
+
+### Ask for a specific edit rather than a general rewrite
+
+**What happened:** On December 11, Apple added a way to describe a particular change in Writing Tools on supported devices.
+
+**Why it matters:** A volunteer coordinator might want a shorter welcome email without changing the arrival time. Naming the edit gives the coordinator something concrete to check.
+
+**What to do:** If you already have access, try “Shorten the introduction; keep the date and time exactly as written” on a made-up invitation.
+
+**Source:** [Apple’s Writing Tools announcement, December 11](https://www.apple.com/newsroom/2024/12/apple-intelligence-now-features-image-playground-genmoji-and-more/)
+
+### Ask a follow-up question while listening to a report
+
+**What happened:** On December 13, Google began rolling out an experimental option in NotebookLM. A listener could interrupt an AI-generated audio discussion of their sources and ask the automated hosts a question.
+
+**Why it matters:** A board member could use a public annual report to practise asking what a budget term means before a meeting. The spoken answer is a starting point, not evidence for a decision.
+
+**What to do:** Find the passage in the original report that supports the answer. If you can't find it, leave the answer out of the board notes.
+
+**Source:** [Google’s NotebookLM announcement, December 13](https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/)
+
+## Try this
+
+**Turn a meeting goal into an agenda**
+
+**Time:** 10 minutes.
+
+**Input:** Pick a fictional decision, such as choosing a date for a community open house. Give the meeting a time limit.
+
+**Starter prompt:**
+
+> Using only this fictional goal, [choose a date for a community open house], draft a [20]-minute agenda with three topics. For each, give a question and a time limit. Leave the decision to the team.
+
+**Expected output:** Three questions with time limits adding up to 20 minutes.
+
+**Adapt:** For a small shop, swap the open house for choosing a window display.
+
+**Check:** Add up the minutes and remove any invented details. The meeting lead approves the agenda before sharing it.
+
+**Privacy:** Use made-up details only. Leave out names, calendars and internal notes.
+
+**Access:** Use an approved free text chat; no uploads or paid plan needed. If work chat tools aren't approved, write the three questions yourself.
+
+## Watch out for
+
+Public reports are useful practice material. Private board minutes are not a substitute: a real name or a personnel decision can slip into a prompt. Use an invented example instead.
 
 ---
 
-🛠️ **Tools You Can Use Today**
+— The TRLeadership team
 
-[**ChatGPT's desktop app now reads your screen — here's why that matters (2 minute read)**](VERIFY-URL)
-The latest ChatGPT desktop app can see what's on your screen when you ask it to. Open a spreadsheet, ask "what's wrong with this formula?" and it just… tells you. No copy-paste, no explaining context. If you haven't downloaded the desktop version yet, this is the feature that makes it worth it.
-
-[**Microsoft Copilot is now inside Excel — and it's actually useful (3 minute read)**](VERIFY-URL)
-Copilot can now generate formulas from plain English, spot trends in your data, and create charts with a sentence. "Show me Q2 sales by region as a bar chart" actually works. If your company has Microsoft 365, this is likely already available — ask your IT team.
-
-[**Claude's "Projects" feature lets you upload company documents as reference (2 minute read)**](VERIFY-URL)
-Upload your employee handbook, style guide, or meeting notes, and Claude will reference them in every conversation. Great for onboarding new hires or getting consistent answers about company policies without digging through a shared drive.
-
----
-
-🏢 **AI at Work**
-
-[**Deloitte survey: 61% of office workers now use AI tools weekly (4 minute read)**](VERIFY-URL — stat is illustrative; replace with a real, linked survey before sending)
-The number jumped from 38% a year ago. The interesting part: most of them are using personal accounts, not company-provided tools. That's a shadow IT problem waiting to happen — and an opportunity for leaders who get ahead of it.
-
-[**How a 15-person marketing agency cut proposal time from 3 days to 3 hours (3 minute read)**](VERIFY-URL — replace with a real linked case study)
-They didn't hire anyone. They didn't buy expensive software. One team member built a custom GPT with their past proposals, pricing, and case studies. Now they feed it the RFP and get an 80%-done draft back. The founder said the key wasn't the tech — it was having someone on the team willing to experiment for two afternoons.
-
----
-
-📋 **Quick Wins**
-
-**This week's copy-paste prompt:**
-
-> *"I need to give feedback to a colleague who missed a deadline. They do great work but reliability is becoming an issue. Draft a message that's direct but preserves the relationship. Keep it under 150 words."*
-
-Try it in ChatGPT or Claude. The AI won't nail your voice, but it'll give you a starting point that's 10x better than staring at a blank email.
-
-**One more:**
-
-> *"Summarize this meeting transcript into: (1) decisions made, (2) action items with owners, (3) topics we should revisit next time."*
-
-If your video call tool doesn't auto-summarize yet, paste the transcript into any AI tool with this prompt.
-
----
-
-🔍 **What Leaders Need to Know**
-
-[**Your team is probably using AI already — and not telling you (3 minute read)**](VERIFY-URL)
-Multiple surveys now show that employees hide AI use from managers because they're afraid of looking lazy or getting in trouble. The fix isn't a ban. It's clear guidelines: what's allowed, what needs disclosure, and what's off-limits. If you haven't had this conversation with your team, this week is a good time.
-
-[**The data privacy trap in "personal" AI accounts (3 minute read)**](VERIFY-URL)
-Here's what most teams get wrong: it's not free vs. paid — it's personal vs. business. Personal accounts on ChatGPT and Claude (including paid Plus, Pro, and Max plans) can use your conversations for model training unless you find the setting and turn it off. Business plans like ChatGPT Team and Claude for Work don't train on your data, period. If anyone on your team pastes client data or internal strategy into a personal account, that's your gap. A business plan at $25-30/user/month is the cheapest insurance you'll buy.
-
----
-
-⚡ **Worth a Click**
-
-- [**Google's AI note-taker is now free for everyone (2 minute read)**](VERIFY-URL) — If you're not on Microsoft, Google's "NotebookLM" just dropped the paywall. Upload meeting notes, PDFs, or docs and ask questions against them.
-- [**Apple Intelligence — what actually shipped and what didn't (4 minute read)**](VERIFY-URL) — The short version: writing tools and notification summaries are here. The Siri overhaul everyone expected? Still coming.
-- [**"I replaced my executive assistant with AI for a month" (5 minute read)**](VERIFY-URL) — A CEO's honest account. Spoiler: scheduling still needs a human, but research and briefing memos are 90% automated.
-- [**New study: AI makes less-experienced workers dramatically more productive (4 minute read)**](VERIFY-URL) — The biggest gains aren't at the top. Junior employees using AI performed at near-senior levels on writing and analysis tasks.
-- [**Notion AI now connects to Google Drive and Slack (2 minute read)**](VERIFY-URL) — If your team lives in Notion, you can now search across all three from one place.
-
----
-
-*Enjoying The AI Edge? Forward this to a colleague. They can subscribe at [trleadership.ca/newsletter](https://trleadership.ca/newsletter).*
-
-*Have a tip or tool to share? Reply to this email — we read every one.*
-
-— Randy & the TRLeadership Team
-
-*You're receiving this because you subscribed at trleadership.ca or opted in through a TRLeadership program.*
-*TRLeadership · [Mailing address] · [Unsubscribe](UNSUBSCRIBE-MERGE-TAG)*
+*Sample footer only. A real send must include the sender’s mailing address and a working unsubscribe link.*

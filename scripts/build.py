@@ -79,7 +79,7 @@ def wrap_shell(body: str, meta: dict) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>{meta.get("subject", "The AI Edge")}</title>
+<title>{meta.get("subject", "This Week in AI")}</title>
 </head>
 <body style="margin:0;padding:0;background:#ffffff;font-family:{b['font']};">
 <!-- inbox preview text (hidden) -->

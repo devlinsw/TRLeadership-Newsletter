@@ -24,6 +24,8 @@ from datetime import datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
 
+from editorial import CANDIDATE_GUIDE
+
 try:
     import feedparser
 except ImportError:
@@ -90,8 +92,11 @@ def render_report(sections: dict, errors: dict, days: int) -> str:
     out = [
         f"# Candidate stories — {today} (last {days} days)",
         "",
-        f"{total} items across {len(sections)} feeds. Check the keepers, cut the rest,",
-        "then draft from `templates/issue-template.md`. Target: 10-12 kept items.",
+        f"{total} candidates across {len(sections)} feeds. A feed entry is a lead, not evidence.",
+        "",
+        CANDIDATE_GUIDE,
+        "",
+        "Draft from `templates/issue-template.md` after screening.",
         "",
         "**Manual-scan sources (no RSS):** LinkedIn, TLDR AI, Anthropic news.",
         "",

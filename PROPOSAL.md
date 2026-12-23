@@ -1,5 +1,7 @@
 # Newsletter Proposal for TRLeadership
 
+> **Historical proposal.** Naming options, sample sections and production targets below are retained for context. For the adopted **This Week in AI** format, use the [README](README.md), [current template](templates/issue-template.md) and [production checklist](PRODUCTION-CHECKLIST.md).
+
 ## The Concept
 
 A clean, scannable weekly email that demystifies AI for non-technical professionals — curated specifically around **how AI helps you at work**, not the tech industry itself.

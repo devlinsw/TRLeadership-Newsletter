@@ -1,70 +1,32 @@
-# TRLeadership Newsletter — working title "The AI Edge"
+# This Week in AI | TRLeadership
 
-A TLDR-style weekly newsletter for TRLeadership's audience: beginner-level AI news and practical tips customized for the workplace.
+A Friday briefing for business leaders and non-profit staff who are new to artificial intelligence (AI). Readers should leave knowing what changed, whether it affects their team, and one small thing they can try. No technical background or paid AI account is assumed.
 
-> ⚠️ **Naming:** "The AI Edge" is used by 6+ existing newsletters. See the name options in [`PROPOSAL.md`](PROPOSAL.md) — recommendation is a brand-anchored name like "The TRLeadership Brief".
+[Read the illustrative issue](sample-issue-001.md) · [Start a draft](templates/issue-template.md) · [Production checklist](PRODUCTION-CHECKLIST.md)
 
-**Audience:** Business professionals, leaders, and managers who want to use AI tools (ChatGPT, Microsoft Copilot, Claude, etc.) to work smarter — not people who write code.
+## What goes in an issue
 
-**Format:** Clean, scannable email. 4-5 curated sections with 1-2 sentence summaries per item. Modeled after [TLDR](https://tldr.tech).
+1. **The week in one minute.** Give the week's main takeaway in two or three sentences.
+2. **Stories that matter.** Pick three to five developments. For each, say what happened, why it matters to a specific team, what to do (including “No action needed yet”), and link the dated source. Put facts in the first part and your interpretation in the second.
+3. **Try this.** One short exercise using fictional or public inputs, a copyable prompt, a free option and a human check.
+4. **Watch out for.** Where relevant, name one practical risk and what to do about it. Add a short glossary or links for further reading only if they help.
 
-**Cadence:** Weekly (Friday mornings).
+Include both business and non-profit examples across the issue; not every story needs to apply to everyone. Explain unfamiliar terms on first use, and qualify claims about price, eligibility or rollout. The [original strategy proposal](PROPOSAL.md) is background; this format and the current template supersede its naming and section suggestions.
 
----
+## Draft, check and build
 
-## Repository structure
+Set up an isolated Python environment, then run `python -m pip install -r requirements-dev.txt` (or `requirements.txt` for the build tools only).
 
-| Path | Purpose |
-|---|---|
-| [`PROPOSAL.md`](PROPOSAL.md) | Strategy: rationale, section structure, tooling comparison, growth plan, CASL compliance, editorial-integrity rules, naming |
-| [`PRODUCTION-CHECKLIST.md`](PRODUCTION-CHECKLIST.md) | The ≤90-minute weekly workflow, fact-check gate, and kill criteria |
-| [`sample-issue-001.md`](sample-issue-001.md) | Sample first issue. Illustrative — every `VERIFY-URL` must become a real source link before any send |
-| [`templates/issue-template.md`](templates/issue-template.md) | Copy this to start each issue: subject/preview front matter, read-time slots, compliant footer |
-| [`scripts/curate.py`](scripts/curate.py) | Pulls the week's candidate stories from RSS feeds into a checklist |
-| [`scripts/feeds.json`](scripts/feeds.json) | Which feeds to pull — edit freely |
-| [`scripts/build.py`](scripts/build.py) | Converts an issue's markdown into email-safe HTML + subject/preview, with pre-flight link checks |
-| [`tests/`](tests/) | Test suite (runs in CI on every push) |
-| [`CHANGELOG.md`](CHANGELOG.md) | What changed and when |
-
-## Setup (once)
-
-```bash
-pip install -r requirements.txt        # markdown + feedparser
-pip install -r requirements-dev.txt    # + pytest, if you'll run tests
-```
-
-## Weekly workflow
-
-```bash
-# 1. Collect candidates (Thu, ~1 min) — writes issues/candidates-YYYY-MM-DD.md
-python3 scripts/curate.py
-
-# 2. Draft — check the keepers in the candidates file, then:
+```sh
+python3 scripts/curate.py                        # collect candidates under issues/
 cp templates/issue-template.md issues/issue-002.md
-#    ...write the issue, run the fact-check gate in PRODUCTION-CHECKLIST.md...
-
-# 3. Build — generates issue-002.html + prints subject/preview text
-python3 scripts/build.py issues/issue-002.md
-```
-
-Paste the HTML into the email platform (or on Buttondown, paste the markdown directly). `build.py` refuses to stay quiet about empty `[]()` links or leftover `VERIFY` tags.
-
-## Testing
-
-```bash
+# Edit the draft. Use the next unused issue number.
+python3 scripts/build.py issues/issue-002.md     # writes HTML and prints subject + preview
 python -m pytest tests/ -v
 ```
 
-CI runs the same suite on every push and pull request (`.github/workflows/tests.yml`).
+In the combined editorial workflow, use a card from `try-this/` (e.g. `python3 scripts/try_this.py card meeting-agenda`) or write one in that format. Run `python3 scripts/try_this.py check issues/issue-002.md` and `python3 scripts/editorial.py issues/issue-002.md` before building the final copy.
 
-## Publishing this repo to GitHub
+**Before publication:** Open each source and verify the event date, claims, costs and access restrictions; look for hype and unexplained jargon. Read the result as someone using AI for the first time. Ask a second reader to point to the practical takeaway. Replace every draft marker, supply the actual sender address, and test the unsubscribe link and footer in the email platform. An HTML build is a preview, not fact-checking, scheduling or sending.
 
-```bash
-git init && git add -A
-git commit -m "v0.3.0: proposal, sample issue, templates, build + curation scripts, tests, CI"
-git branch -M main
-git remote add origin git@github.com:YOUR-USERNAME/trleadership-newsletter.git
-git push -u origin main
-```
-
-Keep it **private** — issue drafts and subscriber strategy don't need to be public.
+Keep private drafts and subscriber information out of sample issues and test fixtures.
