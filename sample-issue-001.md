@@ -1,80 +1,79 @@
 ---
-subject: "🛠️ ChatGPT can see your screen + the $0 fix for shadow AI"
-preview: "Plus: Copilot in Excel, one prompt for hard feedback, and the data privacy trap."
-issue: 001
-date: 2026-07-04
+subject: "Illustrative sample · Check the deadline behind Google’s new summaries"
+preview: "Illustrative sample · Turn volunteer notes into an action list without guessing who’s responsible."
+issue: "001"
+date: "2024-05-17"
 ---
 
-# The AI Edge — July 4, 2026
+# This Week in AI · May 17, 2024
 
-*Your weekly guide to using AI at work — no jargon, just what matters.*
+**Illustrative sample** · By TRLeadership · Issue 001
 
----
+For business leaders and nonprofit staff new to artificial intelligence (AI).
 
-🛠️ **Tools You Can Use Today**
+This edition describes the week ending May 17, 2024. The workplace examples are fictional.
 
-[**ChatGPT's desktop app now reads your screen — here's why that matters (2 minute read)**](VERIFY-URL)
-The latest ChatGPT desktop app can see what's on your screen when you ask it to. Open a spreadsheet, ask "what's wrong with this formula?" and it just… tells you. No copy-paste, no explaining context. If you haven't downloaded the desktop version yet, this is the feature that makes it worth it.
+## The week in one minute
 
-[**Microsoft Copilot is now inside Excel — and it's actually useful (3 minute read)**](VERIFY-URL)
-Copilot can now generate formulas from plain English, spot trends in your data, and create charts with a sentence. "Show me Q2 sales by region as a bar chart" actually works. If your company has Microsoft 365, this is likely already available — ask your IT team.
+- Seeing a [Google search summary](https://blog.google/products/search/generative-ai-google-search-may-2024/) (5 min read)? Check deadlines on the original page.
+- Before paying for [ChatGPT access](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/) (3 min read), check what the free version offers your team.
+- Wait to change email routines until you have [Google’s updated side panel](https://workspace.google.com/blog/product-announcements/new-ways-engage-gemini-workspace) (5 min read).
 
-[**Claude's "Projects" feature lets you upload company documents as reference (2 minute read)**](VERIFY-URL)
-Upload your employee handbook, style guide, or meeting notes, and Claude will reference them in every conversation. Great for onboarding new hires or getting consistent answers about company policies without digging through a shared drive.
+## Stories that matter
 
----
+**Google starts adding AI summaries to US searches**
 
-🏢 **AI at Work**
+**What happened** — On May 14, Google began rolling out AI Overviews in the US. These are computer-written summaries with links to more information.
 
-[**Deloitte survey: 61% of office workers now use AI tools weekly (4 minute read)**](VERIFY-URL — stat is illustrative; replace with a real, linked survey before sending)
-The number jumped from 38% a year ago. The interesting part: most of them are using personal accounts, not company-provided tools. That's a shadow IT problem waiting to happen — and an opportunity for leaders who get ahead of it.
+**Why it matters** — Fictional nonprofit example. A grant writer looking for a deadline could miss a different closing date for first-time applicants if the summary leaves out that exception.
 
-[**How a 15-person marketing agency cut proposal time from 3 days to 3 hours (3 minute read)**](VERIFY-URL — replace with a real linked case study)
-They didn't hire anyone. They didn't buy expensive software. One team member built a custom GPT with their past proposals, pricing, and case studies. Now they feed it the RFP and get an 80%-done draft back. The founder said the key wasn't the tech — it was having someone on the team willing to experiment for two afternoons.
+**What to do** — Check the date for your applicant group on the funder’s own page before adding it to your calendar.
 
----
+**Source** — [Google’s US rollout of AI Overviews](https://blog.google/products/search/generative-ai-google-search-may-2024/) (5 min read)
 
-📋 **Quick Wins**
+**ChatGPT begins offering its new model for free**
 
-**This week's copy-paste prompt:**
+**What happened** — On May 13, OpenAI started giving free ChatGPT users limited access to GPT-4o, the software that generates its replies.
 
-> *"I need to give feedback to a colleague who missed a deadline. They do great work but reliability is becoming an issue. Draft a message that's direct but preserves the relationship. Keep it under 150 words."*
+**Why it matters** — Fictional business example. A shop manager drafting an occasional sign might have enough access without a paid plan. Frequent drafts could hit the usage limit.
 
-Try it in ChatGPT or Claude. The AI won't nail your voice, but it'll give you a starting point that's 10x better than staring at a blank email.
+**What to do** — Before requesting a subscription, check whether your approved free account already offers GPT-4o for a short fictional draft.
 
-**One more:**
+**Source** — [OpenAI’s announcement of free access and usage limits](https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free/) (3 min read)
 
-> *"Summarize this meeting transcript into: (1) decisions made, (2) action items with owners, (3) topics we should revisit next time."*
+**Google starts testing automatic summaries beside Gmail conversations**
 
-If your video call tool doesn't auto-summarize yet, paste the transcript into any AI tool with this prompt.
+**What happened** — On May 14, Google began releasing an updated side panel for Gemini, its AI assistant, to two test groups called Workspace Labs and Gemini for Workspace Alpha. Google said the panel could automatically summarize a conversation.
 
----
+**Why it matters** — Fictional nonprofit example. A volunteer coordinator outside the test groups can’t count on everyone seeing the same summary when catching up on email.
 
-🔍 **What Leaders Need to Know**
+**What to do** — Keep writing handover notes until everyone on the team has approved access.
 
-[**Your team is probably using AI already — and not telling you (3 minute read)**](VERIFY-URL)
-Multiple surveys now show that employees hide AI use from managers because they're afraid of looking lazy or getting in trouble. The fix isn't a ban. It's clear guidelines: what's allowed, what needs disclosure, and what's off-limits. If you haven't had this conversation with your team, this week is a good time.
+**Source** — [Google Workspace’s guide to the updated Gemini panel and test groups](https://workspace.google.com/blog/product-announcements/new-ways-engage-gemini-workspace) (5 min read)
 
-[**The data privacy trap in "personal" AI accounts (3 minute read)**](VERIFY-URL)
-Here's what most teams get wrong: it's not free vs. paid — it's personal vs. business. Personal accounts on ChatGPT and Claude (including paid Plus, Pro, and Max plans) can use your conversations for model training unless you find the setting and turn it off. Business plans like ChatGPT Team and Claude for Work don't train on your data, period. If anyone on your team pastes client data or internal strategy into a personal account, that's your gap. A business plan at $25-30/user/month is the cheapest insurance you'll buy.
+## Try This
 
----
+**Volunteer meeting summary**
 
-⚡ **Worth a Click**
 
-- [**Google's AI note-taker is now free for everyone (2 minute read)**](VERIFY-URL) — If you're not on Microsoft, Google's "NotebookLM" just dropped the paywall. Upload meeting notes, PDFs, or docs and ask questions against them.
-- [**Apple Intelligence — what actually shipped and what didn't (4 minute read)**](VERIFY-URL) — The short version: writing tools and notification summaries are here. The Siri overhaul everyone expected? Still coming.
-- [**"I replaced my executive assistant with AI for a month" (5 minute read)**](VERIFY-URL) — A CEO's honest account. Spoiler: scheduling still needs a human, but research and briefing memos are 90% automated.
-- [**New study: AI makes less-experienced workers dramatically more productive (4 minute read)**](VERIFY-URL) — The biggest gains aren't at the top. Junior employees using AI performed at near-senior levels on writing and analysis tasks.
-- [**Notion AI now connects to Google Drive and Slack (2 minute read)**](VERIFY-URL) — If your team lives in Notion, you can now search across all three from one place.
+**Problem** — Volunteers need a clear list of decisions and who will act. Allow 12 minutes.
 
----
+**Set up (2 minutes)** — Use only an existing, workplace-approved free AI text tool. Otherwise make the list by hand from the same prompt. No new account, payment, integration or upload is needed. Use invented details only. Exclude confidential, personal, donor, client, employee and regulated information.
 
-*Enjoying The AI Edge? Forward this to a colleague. They can subscribe at [trleadership.ca/newsletter](https://trleadership.ca/newsletter).*
+**Draft (5 minutes)** — Copy this prompt or follow it on paper.
 
-*Have a tip or tool to share? Reply to this email — we read every one.*
+> Turn these fictional notes into an action list with one line per decision. Give the action, owner and deadline. Write “unknown” for anything missing. Leave suggestions out. Notes: [Welcome team will print signs by Friday]. [We agreed to reserve a room by Tuesday]. [Someone suggested snacks].
+
+**Review (5 minutes)** — Expect two actions. Compare both decisions and deadlines with the notes. The room owner must be unknown and snacks must stay off the list. Remove sensitive details, flag unknowns and correct or discard errors. Personally approve the list before any use.
+
+**Adapt** — Try a fictional shop handover with one unassigned task. Adjust the checks to match the new notes.
+
+## Watch out for
+
+A summary can turn a suggestion into a commitment. Before assigning a task, find the line where the group agreed to it. If there’s no agreement, leave it off the action list.
+
+*Have a tip to share? In a live issue, reply to this email.*
 
 — Randy & the TRLeadership Team
 
-*You're receiving this because you subscribed at trleadership.ca or opted in through a TRLeadership program.*
-*TRLeadership · [Mailing address] · [Unsubscribe](UNSUBSCRIBE-MERGE-TAG)*
+*Demonstration footer only. Subscribers would receive this because they opted in through TRLeadership. The mailing address and unsubscribe control are omitted from this sample. No mailing controls are active.*

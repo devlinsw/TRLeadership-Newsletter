@@ -1,3 +1,5 @@
+> **Historical proposal.** For the current title, sections and workflow, follow the [production checklist](PRODUCTION-CHECKLIST.md) and [issue template](templates/issue-template.md).
+
 # Newsletter Proposal for TRLeadership
 
 ## The Concept

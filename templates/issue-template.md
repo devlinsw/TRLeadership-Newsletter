@@ -1,76 +1,43 @@
 ---
-subject: "🛠️ [Lead item in ~6 words] + [second hook]"
-preview: "[One sentence continuing the subject line — shows next to it in the inbox. ~90 chars max.]"
-issue: 000
-date: YYYY-MM-DD
+subject: "[Strongest decision, written last]"
+preview: "[A different useful detail in about 90 characters]"
+issue: "NNN"
+date: "YYYY-MM-DD"
 ---
 
-# The AI Edge — [Month D, YYYY]
+# This Week in AI · [Friday date]
 
-*Your weekly guide to using AI at work — no jargon, just what matters.*
+By TRLeadership · Issue [NNN]
 
----
+For business leaders and nonprofit staff new to artificial intelligence (AI).
 
-🛠️ **Tools You Can Use Today**
+## The week in one minute
 
-[**Headline: what changed + why the reader cares (X minute read)**](SOURCE-URL)
-2-3 sentences. Lead with what it does for them, not what it is. End with the one action: download it, ask IT, try it Monday.
+- [Decision from a story](SOURCE-URL) (X min read). [Use up to three bullets within 90 words.]
 
-[**Second tool item (X minute read)**](SOURCE-URL)
-2-3 sentences.
+## Stories that matter
 
-[**Third tool item — optional (X minute read)**](SOURCE-URL)
-2-3 sentences.
+**[Change-led headline. Repeat this block for three to five stories.]**
 
----
+**What happened** — [One or two factual sentences. Explain new terms here.]
 
-🏢 **AI at Work**
+**Why it matters** — [How might this affect a named role and task?]
 
-[**Real-company story: outcome first, tech second (X minute read)**](SOURCE-URL)
-2-4 sentences. Numbers make these land ("cut proposal time from 3 days to 3 hours"). Every number must trace to the linked source — no stat without a link.
+**What to do** — [One practical step or “No action needed yet.”]
 
-[**Second story or survey finding (X minute read)**](SOURCE-URL)
-2-4 sentences.
+**Source** — [Descriptive title](SOURCE-URL) (X min read)
 
----
+## Try This
 
-📋 **Quick Wins**
+[Copy one complete exercise from TRY-THIS.md with its title in bold, safety rules, prompt, manual option and review.]
 
-**This week's copy-paste prompt:**
+## Watch out for
 
-> *"[The prompt, written exactly as the reader should paste it. Specific scenario, clear constraints, output format.]"*
+[Remove this section if unnecessary. Otherwise name one risk and how to reduce it.]
 
-One sentence on where to use it and what to expect.
+## Glossary
 
-**One more:**
-
-> *"[Second prompt.]"*
-
-One sentence of context.
-
----
-
-🔍 **What Leaders Need to Know**
-
-[**Policy / ethics / team-management item (X minute read)**](SOURCE-URL)
-2-4 sentences. Filter: "what should a leader *do* about this?" End with the action.
-
-[**Second leadership item (X minute read)**](SOURCE-URL)
-2-4 sentences.
-
----
-
-⚡ **Worth a Click**
-
-- [**Item one (X minute read)**](SOURCE-URL) — one-line hook.
-- [**Item two (X minute read)**](SOURCE-URL) — one-line hook.
-- [**Item three (X minute read)**](SOURCE-URL) — one-line hook.
-- [**Item four (X minute read)**](SOURCE-URL) — one-line hook.
-- [**Item five (X minute read)**](SOURCE-URL) — one-line hook.
-
----
-
-*Enjoying The AI Edge? Forward this to a colleague. They can subscribe at [trleadership.ca/newsletter](https://trleadership.ca/newsletter).*
+[Remove this section unless readers need a reminder. Repeat at most two definitions.]
 
 *Have a tip or tool to share? Reply to this email — we read every one.*
 
