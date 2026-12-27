@@ -1,70 +1,27 @@
-# TRLeadership Newsletter — working title "The AI Edge"
+# This Week in AI
 
-A TLDR-style weekly newsletter for TRLeadership's audience: beginner-level AI news and practical tips customized for the workplace.
+TRLeadership’s Friday briefing helps business leaders and nonprofit staff who are new to artificial intelligence decide what to change at work and what can wait.
 
-> ⚠️ **Naming:** "The AI Edge" is used by 6+ existing newsletters. See the name options in [`PROPOSAL.md`](PROPOSAL.md) — recommendation is a brand-anchored name like "The TRLeadership Brief".
+## Make an issue
 
-**Audience:** Business professionals, leaders, and managers who want to use AI tools (ChatGPT, Microsoft Copilot, Claude, etc.) to work smarter — not people who write code.
+1. Collect links manually or run `python3 scripts/curate.py` for a candidate report from [configured feeds](scripts/feeds.json). Apply the [production checklist](PRODUCTION-CHECKLIST.md) to each change. Keep three to five distinct decisions across both sectors.
+2. Start from the [template](templates/issue-template.md) using the commands below. See the [illustrative edition](sample-issue-001.md) for finished copy.
+3. Draft **Stories that matter** with **What happened**, **Why it matters**, **What to do** and **Source**. Lead the email with **The week in one minute** drawn from those stories. Follow the stories with one complete [Try This](TRY-THIS.md) exercise, then **Watch out for** and **Glossary** only when needed. Finish the footer and write the subject last.
+4. Run the checklist’s fact and preview gates. The [builder](scripts/build.py) prints inbox copy and writes HTML beside the Markdown. It can warn about placeholders but cannot verify claims or destinations.
 
-**Format:** Clean, scannable email. 4-5 curated sections with 1-2 sentence summaries per item. Modeled after [TLDR](https://tldr.tech).
-
-**Cadence:** Weekly (Friday mornings).
-
----
-
-## Repository structure
-
-| Path | Purpose |
-|---|---|
-| [`PROPOSAL.md`](PROPOSAL.md) | Strategy: rationale, section structure, tooling comparison, growth plan, CASL compliance, editorial-integrity rules, naming |
-| [`PRODUCTION-CHECKLIST.md`](PRODUCTION-CHECKLIST.md) | The ≤90-minute weekly workflow, fact-check gate, and kill criteria |
-| [`sample-issue-001.md`](sample-issue-001.md) | Sample first issue. Illustrative — every `VERIFY-URL` must become a real source link before any send |
-| [`templates/issue-template.md`](templates/issue-template.md) | Copy this to start each issue: subject/preview front matter, read-time slots, compliant footer |
-| [`scripts/curate.py`](scripts/curate.py) | Pulls the week's candidate stories from RSS feeds into a checklist |
-| [`scripts/feeds.json`](scripts/feeds.json) | Which feeds to pull — edit freely |
-| [`scripts/build.py`](scripts/build.py) | Converts an issue's markdown into email-safe HTML + subject/preview, with pre-flight link checks |
-| [`tests/`](tests/) | Test suite (runs in CI on every push) |
-| [`CHANGELOG.md`](CHANGELOG.md) | What changed and when |
-
-## Setup (once)
+From the repository root, install dependencies once and start a fresh draft with an unused number.
 
 ```bash
-pip install -r requirements.txt        # markdown + feedparser
-pip install -r requirements-dev.txt    # + pytest, if you'll run tests
-```
-
-## Weekly workflow
-
-```bash
-# 1. Collect candidates (Thu, ~1 min) — writes issues/candidates-YYYY-MM-DD.md
-python3 scripts/curate.py
-
-# 2. Draft — check the keepers in the candidates file, then:
+python3 -m pip install -r requirements-dev.txt
+mkdir -p issues
 cp templates/issue-template.md issues/issue-002.md
-#    ...write the issue, run the fact-check gate in PRODUCTION-CHECKLIST.md...
+```
 
-# 3. Build — generates issue-002.html + prints subject/preview text
+After editing, run these checks and open the resulting HTML locally in a browser. Substitute `sample-issue-001.md` for a ready-made preview.
+
+```bash
 python3 scripts/build.py issues/issue-002.md
+python3 -m pytest tests/ -v
 ```
 
-Paste the HTML into the email platform (or on Buttondown, paste the markdown directly). `build.py` refuses to stay quiet about empty `[]()` links or leftover `VERIFY` tags.
-
-## Testing
-
-```bash
-python -m pytest tests/ -v
-```
-
-CI runs the same suite on every push and pull request (`.github/workflows/tests.yml`).
-
-## Publishing this repo to GitHub
-
-```bash
-git init && git add -A
-git commit -m "v0.3.0: proposal, sample issue, templates, build + curation scripts, tests, CI"
-git branch -M main
-git remote add origin git@github.com:YOUR-USERNAME/trleadership-newsletter.git
-git push -u origin main
-```
-
-Keep it **private** — issue drafts and subscriber strategy don't need to be public.
+The [tests](tests/) cover the scripts. Inspect each issue separately. See the [changelog](CHANGELOG.md) for past changes and the [original proposal](PROPOSAL.md) for historical context.
